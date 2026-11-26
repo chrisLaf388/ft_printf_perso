@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 16:16:15 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/26 12:04:15 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:32:36 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,8 +20,8 @@ int main()
 {
 	// ft_printf("lalal est la");
 	// printf("lalal est la");
-	
-	ft_printf("je m'appelle : %s %s %s", "Francois", "Francois", "Francois");
+
+	ft_printf("je m'appelle : %s %s %s", "Francois", "Benoit", "Titi");
 	// printf("je m'appelle : ", "Francois");
 }
 
@@ -33,7 +33,7 @@ int main()
 // int main()
 // {
 // 	ft_printf("hello les gens\n");
-	
+
 // 	ft_printf("Afficher un caractere : %c\n", '4');
 // 	ft_printf("hello les gens : %s\n", "lala et titi");
 
@@ -57,7 +57,7 @@ int main()
 
 // 	// X
 // }
-	
+
 
 	// ft_printf("C'est deux nombres : %d - %d\n", 42, 421);
 	// // %i integer en base 10
@@ -66,5 +66,3 @@ int main()
 	// // %u unsigned decimal en base 10
 	// ft_printf("C'est un nombre : %i\n", 42.10);
 	// // %x number in hexa (base 16) lower format
-	
-	
