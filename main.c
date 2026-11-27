@@ -6,7 +6,7 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 16:16:15 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/27 13:33:26 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:40:15 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,9 +41,12 @@ int main()
 	// So 033 would be 27 with %i but 33 with %d.
 	// int size = printf("%i\n", 033);
 	// printf("printf : %i\n", 0x033);
+	// int size = ft_printf("%u\n", -33, 10, 193);
+	// printf("%u\n", -33, 10, 193);
+	// printf("printf : %u\n", 33);
 
-	int size = ft_printf("%u\n", -33, 10, 193);
-	printf("printf : %u\n", 33);
+	// printf("%x\n", 6540161203);
+	// ft_printf("%x\n", 6540161203);
 
 	// int fsize = ft_printf("ft_printf : %d\n", a);
 	// printf("fsize : %d\n", fsize);
