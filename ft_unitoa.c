@@ -6,7 +6,7 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 08:35:47 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/27 13:31:12 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/27 15:34:08 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,17 +61,11 @@ static void	get_unitoa(char *str_nbr, unsigned int n)
 
 char	*ft_unitoa(unsigned int n)
 {
-	int		is_minus;
 	int		size;
 	char	*str_nbr;
 
 	if (n == 0)
 		return (ft_strdup((const char *)"0"));
-	if (n < 0)
-	{
-		is_minus = 1;
-		n *= -1;
-	}
 	size = get_unitoa_size(n);
 	str_nbr = malloc(sizeof(char) * (size + 1));
 	if (!str_nbr)
