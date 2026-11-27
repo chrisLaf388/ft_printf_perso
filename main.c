@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
+/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 16:16:15 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/26 18:32:36 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/27 13:33:26 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,33 @@ int main()
 	// ft_printf("lalal est la");
 	// printf("lalal est la");
 
-	ft_printf("je m'appelle : %s %s %s", "Francois", "Benoit", "Titi");
-	// printf("je m'appelle : ", "Francois");
+	// int size = ft_printf("je m'appelle : %s, %c, %s!\n", "Francois", 'T', "Titi");
+	// printf("%d\n", size);
+
+	// char *lala; // return (nil)
+	// ft_printf("%p\n", lala);
+	// char *lal = malloc(4);
+	// printf("printf_value : %p\n", lal);
+	// printf("\n");
+	// ft_printf("ft_printf : %p\n", lal);
+
+	// int a = 132;
+	// int size = printf("printf : %d\n", a);
+	// printf("size : %d\n\n", size);
+	// int fsize = ft_printf("ft_printf : %d\n", a);
+	// printf("fsize : %d\n", fsize);
+
+	// %i TODO check if  %i should handle it hexa and octale
+	// So 033 would be 27 with %i but 33 with %d.
+	// int size = printf("%i\n", 033);
+	// printf("printf : %i\n", 0x033);
+
+	int size = ft_printf("%u\n", -33, 10, 193);
+	printf("printf : %u\n", 33);
+
+	// int fsize = ft_printf("ft_printf : %d\n", a);
+	// printf("fsize : %d\n", fsize);
+
 }
 
 // J ai n importe quel donnee en variable et je veux du hexa => comment faire ?
