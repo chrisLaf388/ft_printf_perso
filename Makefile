@@ -15,7 +15,9 @@ C_FILES= ft_bzero.c \
 	ft_unitoa.c \
 	ft_vars_check.c \
 	ft_get_hexa.c \
-	ft_putstr.c
+	ft_putstr.c \
+	display_part1.c \
+	display_part2.c
 
 OBJS := $(C_FILES:.c=.o)
 

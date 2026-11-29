@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_get_hexa.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 16:14:53 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/27 16:15:54 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/29 09:54:14 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,12 +30,12 @@ char	get_hexa_size(long adr)
 char	*get_hexa_value(long adr)
 {
 	char	*res;
-	char	letter[] = "0123456789abcdef";
+	char	*letter;
 	int 	size;
 	int		mod;
 
 	size = get_hexa_size(adr);
-
+	letter = ft_strdup("0123456789abcdef");
 	res = ft_calloc(size + 1, sizeof(char));
 	if (!res)
 		return "";
@@ -46,5 +46,6 @@ char	*get_hexa_value(long adr)
 		--size;
 		res[size] = letter[mod];
 	}
+	free(letter);
 	return (res);
 }
