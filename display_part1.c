@@ -6,24 +6,26 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 08:34:54 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 08:44:19 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 09:42:15 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
+int	display_chars(char *str)
+{
+	put_str(str);
+	return (ft_strlen(str));
+	
+}
+
 int	display_and_count_string(va_list args)
 {
 	char	*arg;
-	char	*null_str;
 
 	arg = va_arg(args, char *);
 	if (!arg)
-	{
-		null_str = ft_strdup("(null)");
-		put_str(null_str);
-		return (ft_strlen(null_str));
-	}
+		return (display_chars("(null)"));
 	put_str(arg);
 	return (ft_strlen(arg));
 }
@@ -46,11 +48,7 @@ int	display_and_count_pointer(va_list args)
 
 	arg = va_arg(args, long);
 	if (arg == 0)
-	{
-		dest = ft_strdup("(nil)");
-		put_str(dest);
-		return (ft_strlen(dest));
-	}
+		return display_chars("(nil)");
 	hex = get_hexa_value(arg);
 	size = ft_strlen(hex);
 	dest = malloc((size + 3) * sizeof(char));
