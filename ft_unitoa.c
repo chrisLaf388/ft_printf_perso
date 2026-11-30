@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_unitoa.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 08:35:47 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/27 15:34:08 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 21:07:39 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,7 +65,9 @@ char	*ft_unitoa(unsigned int n)
 	char	*str_nbr;
 
 	if (n == 0)
-		return (ft_strdup((const char *)"0"));
+	{
+		return (ft_strdup("0"));
+	}
 	size = get_unitoa_size(n);
 	str_nbr = malloc(sizeof(char) * (size + 1));
 	if (!str_nbr)

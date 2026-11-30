@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 09:46:29 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 12:05:18 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:46:37 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,12 +35,12 @@ char	*ft_toupper_str(char *str);
 int		is_format(char c);
 int		is_vars(char *str);
 int		count_vars(char *str);
-char	get_hexa_size(long adr);
-char	*get_hexa_value(long adr, int size);
+char	get_hexa_size(unsigned long adr);
+char	*get_hexa_value(unsigned long adr, int size);
 void	put_str(char *str);
 int		display_and_count_string(char* arg);
 int		display_and_count_carac(int arg);
-int		display_and_count_pointer(long arg);
+int		display_and_count_pointer(unsigned long arg);
 int		display_and_count_hexa(unsigned int arg, char c);
 int		display_and_count_int(int arg);
 int		display_and_count_unint(unsigned int arg);

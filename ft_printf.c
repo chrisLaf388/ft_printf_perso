@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:34:06 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 12:54:07 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 21:08:49 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,13 +19,13 @@ int	display_and_count_args(char *str, va_list args)
 	else if (*str == 'c')
 		return (display_and_count_carac(va_arg(args, int)));
 	else if (*str == 'p')
-		return (display_and_count_pointer(va_arg(args, long)));
+		return (display_and_count_pointer(va_arg(args, unsigned long)));
 	else if (*str == 'd' || *str == 'i')
 		return (display_and_count_int(va_arg(args, int)));
 	else if (*str == 'u')
 		return (display_and_count_unint(va_arg(args, unsigned int)));
 	else if (*str == 'x' || *str == 'X')
-		return (display_and_count_hexa(va_arg(args, unsigned int), *str));
+		return (display_and_count_hexa(va_arg(args, unsigned long), *str));
 	else if (*str == '%' || *str == '\0')
 	{
 		write(1, "%", 1);
@@ -64,14 +64,14 @@ int	ft_printf(const char *words, ...)
 
 
 // TODO DELETE IT
-int main()
-{
-	// TEST(6, print(" %p %p ", LONG_MIN, LONG_MAX));
-	// TEST(8, print(" %p %p ", ULONG_MAX, -ULONG_MAX));
+// int main()
+// {
+// 	// TEST(6, print(" %p %p ", LONG_MIN, LONG_MAX));
+// 	// TEST(8, print(" %p %p ", ULONG_MAX, -ULONG_MAX));
 
-	// TEST(5, print(" %p ", 17));
+// 	// TEST(5, print(" %p ", 17));
 
-	int size = printf("%p\n", LONG_MIN);
-	size = ft_printf("%p\n", LONG_MIN);
-	printf("%d\n", size);
-}
+// 	int size = printf("%u\n", 0);
+// 	size = ft_printf("%u\n", 0);
+// 	printf("%d\n", size);
+// }

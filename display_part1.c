@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   display_part1.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 08:34:54 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 12:31:13 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:42:05 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int	display_chars(char *str)
 {
 	put_str(str);
 	return (ft_strlen(str));
-	
+
 }
 
 int	display_and_count_string(char* arg)
@@ -32,7 +32,7 @@ int	display_and_count_carac(int arg)
 	return (1);
 }
 
-int	display_and_count_pointer(long arg)
+int	display_and_count_pointer(unsigned long arg)
 {
 	char	*hex;
 	int		size;

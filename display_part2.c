@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   display_part2.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 08:34:58 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 12:03:06 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 21:00:56 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,9 @@ int	display_and_count_unint(unsigned int arg)
 	char	*unitoa;
 
 	unitoa = ft_unitoa(arg);
+	if (!unitoa)
+		return (0);
 	size = display_chars(unitoa);
+	free(unitoa);
 	return (size);
 }

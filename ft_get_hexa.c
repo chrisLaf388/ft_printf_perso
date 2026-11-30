@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_get_hexa.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
+/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 16:14:53 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 12:12:48 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 20:44:01 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-char	get_hexa_size(long adr)
+char	get_hexa_size(unsigned long adr)
 {
 	int	size;
 
@@ -27,7 +27,7 @@ char	get_hexa_size(long adr)
 	return (size);
 }
 
-char	*get_hexa_value(long adr, int size)
+char	*get_hexa_value(unsigned long adr, int size)
 {
 	char	*res;
 	char	*letter;
