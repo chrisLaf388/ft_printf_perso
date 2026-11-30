@@ -3,37 +3,35 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
+/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:34:06 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/29 09:56:11 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 08:54:26 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-
-// todo handle --valgrind
 int	display_and_count_args(char *str, va_list args)
 {
 	if (*str == 's')
-		return display_and_count_string(args);
+		return (display_and_count_string(args));
 	else if (*str == 'c')
-		return display_and_count_carac(args);
+		return (display_and_count_carac(args));
 	else if (*str == 'p')
-		return display_and_count_pointer(args);
-	else if (*str == 'd' || *str ==  'i')
-		return display_and_count_int(args);
+		return (display_and_count_pointer(args));
+	else if (*str == 'd' || *str == 'i')
+		return (display_and_count_int(args));
 	else if (*str == 'u')
-		return display_and_count_unint(args);
+		return (display_and_count_unint(args));
 	else if (*str == 'x' || *str == 'X')
-		return display_and_count_hexa(args, *str);
+		return (display_and_count_hexa(args, *str));
 	else if (*str == '%' || *str == '\0')
 	{
-		write(1, "%",1);
+		write(1, "%", 1);
 		return (1);
 	}
-	return 0;
+	return (0);
 }
 
 int	ft_printf(const char *words, ...)
@@ -53,7 +51,8 @@ int	ft_printf(const char *words, ...)
 			count += display_and_count_args((char *)&words[i], args);
 			i++;
 		}
-		else{
+		else
+		{
 			write(1, &words[i], 1);
 			count ++;
 			i++;

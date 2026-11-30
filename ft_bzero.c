@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: clafenet <christophe.lafenetre@learner.    +#+  +:+       +#+        */
+/*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 09:44:35 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/29 09:51:58 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 08:46:09 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-
 
 void	ft_bzero(void *s, size_t n)
 {

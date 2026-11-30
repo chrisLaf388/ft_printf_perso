@@ -6,12 +6,11 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 17:11:15 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/27 11:43:29 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 08:48:12 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-
 
 char	*ft_strdup(const char *s)
 {

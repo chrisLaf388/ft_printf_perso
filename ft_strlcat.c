@@ -6,12 +6,11 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 14:51:15 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/27 10:35:04 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 08:46:03 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-
 
 size_t	ft_strlcat(char *dst, const char *src, size_t dsize)
 {
