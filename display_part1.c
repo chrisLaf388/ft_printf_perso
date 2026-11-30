@@ -6,7 +6,7 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 08:34:54 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 09:42:15 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:31:13 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,45 +19,36 @@ int	display_chars(char *str)
 	
 }
 
-int	display_and_count_string(va_list args)
+int	display_and_count_string(char* arg)
 {
-	char	*arg;
-
-	arg = va_arg(args, char *);
-	if (!arg)
+	if (!arg || arg == NULL)
 		return (display_chars("(null)"));
-	put_str(arg);
-	return (ft_strlen(arg));
+	return (display_chars(arg));
 }
 
-int	display_and_count_carac(va_list args)
+int	display_and_count_carac(int arg)
 {
-	int	arg;
-
-	arg = va_arg(args, int);
 	write(1, &arg, 1);
 	return (1);
 }
 
-int	display_and_count_pointer(va_list args)
+int	display_and_count_pointer(long arg)
 {
-	long	arg;
-	char	*dest;
 	char	*hex;
 	int		size;
 
-	arg = va_arg(args, long);
 	if (arg == 0)
-		return display_chars("(nil)");
-	hex = get_hexa_value(arg);
-	size = ft_strlen(hex);
-	dest = malloc((size + 3) * sizeof(char));
-	if (!dest)
+		return (display_chars("(nil)"));
+	size = get_hexa_size(arg);
+	hex = get_hexa_value(arg, size);
+	if (!hex)
+	{
+		free(hex);
 		return (0);
-	dest[0] = '0';
-	dest[1] = 'x';
-	dest[2] = '\0';
-	ft_strlcat(dest, hex, size + 3);
-	put_str(dest);
-	return (ft_strlen(dest));
+	}
+	write(1, "0", 1);
+	write(1, "x", 1);
+	size = display_chars(hex);
+	free(hex);
+	return (size + 2);
 }

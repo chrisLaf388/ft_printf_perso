@@ -6,7 +6,7 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 09:46:29 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 08:59:11 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:05:18 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,13 +36,15 @@ int		is_format(char c);
 int		is_vars(char *str);
 int		count_vars(char *str);
 char	get_hexa_size(long adr);
-char	*get_hexa_value(long adr);
+char	*get_hexa_value(long adr, int size);
 void	put_str(char *str);
-int		display_and_count_string(va_list args);
-int		display_and_count_carac(va_list args);
-int		display_and_count_pointer(va_list args);
-int		display_and_count_hexa(va_list args, char c);
-int		display_and_count_int(va_list args);
-int		display_and_count_unint(va_list args);
+int		display_and_count_string(char* arg);
+int		display_and_count_carac(int arg);
+int		display_and_count_pointer(long arg);
+int		display_and_count_hexa(unsigned int arg, char c);
+int		display_and_count_int(int arg);
+int		display_and_count_unint(unsigned int arg);
+int		display_chars(char *str);
+
 
 #endif

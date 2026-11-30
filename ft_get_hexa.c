@@ -6,7 +6,7 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 16:14:53 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 09:45:13 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:12:48 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,18 +27,19 @@ char	get_hexa_size(long adr)
 	return (size);
 }
 
-char	*get_hexa_value(long adr)
+char	*get_hexa_value(long adr, int size)
 {
 	char	*res;
 	char	*letter;
-	int		size;
 	int		mod;
 
-	size = get_hexa_size(adr);
 	letter = ft_strdup("0123456789abcdef");
 	res = ft_calloc(size + 1, sizeof(char));
 	if (!res)
-		return ("");
+	{
+		free(letter);
+		return (NULL);
+	}
 	while (size > 0)
 	{
 		mod = adr % 16;

@@ -6,7 +6,7 @@
 /*   By: clafenet <clafenet@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 16:34:06 by clafenet          #+#    #+#             */
-/*   Updated: 2026/11/30 09:40:23 by clafenet         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:54:07 by clafenet         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,17 +15,17 @@
 int	display_and_count_args(char *str, va_list args)
 {
 	if (*str == 's')
-		return (display_and_count_string(args));
+		return (display_and_count_string(va_arg(args, char *)));
 	else if (*str == 'c')
-		return (display_and_count_carac(args));
+		return (display_and_count_carac(va_arg(args, int)));
 	else if (*str == 'p')
-		return (display_and_count_pointer(args));
+		return (display_and_count_pointer(va_arg(args, long)));
 	else if (*str == 'd' || *str == 'i')
-		return (display_and_count_int(args));
+		return (display_and_count_int(va_arg(args, int)));
 	else if (*str == 'u')
-		return (display_and_count_unint(args));
+		return (display_and_count_unint(va_arg(args, unsigned int)));
 	else if (*str == 'x' || *str == 'X')
-		return (display_and_count_hexa(args, *str));
+		return (display_and_count_hexa(va_arg(args, unsigned int), *str));
 	else if (*str == '%' || *str == '\0')
 	{
 		write(1, "%", 1);
@@ -64,22 +64,14 @@ int	ft_printf(const char *words, ...)
 
 
 // TODO DELETE IT
-// int main()
-// {
-// 	char *s2 = "Mussum Ipsum, cacilds vidis litro abertis. Posuere libero varius. Nullam a nisl ut ante blandit hendrerit. Aenean sit amet nisi. Atirei o pau no gatis, per gatis num morreus.";
+int main()
+{
+	// TEST(6, print(" %p %p ", LONG_MIN, LONG_MAX));
+	// TEST(8, print(" %p %p ", ULONG_MAX, -ULONG_MAX));
 
-// 	// print("%s", "");
-// 	// TEST(1, print("%s", ""));
-// 	// TEST(2, print(" %s", ""));
-// 	// TEST(3, print("%s ", ""));
-// 	// TEST(4, print(" %s ", ""));
-// 	// TEST(5, print(" %s ", "-"));
-// 	// TEST(6, print(" %s %s ", "", "-"));
-// 	// TEST(7, print(" %s %s ", " - ", ""));
-// 	// TEST(8, print(" %s %s %s %s %s", " - ", "", "4", "", s2));
-// 	// TEST(9, print(" %s %s %s %s %s ", " - ", "", "4", "", "2 "));
-// 	// TEST(10, print(" NULL %s NULL ", NULL));
-	
-// 	// printf(" NULL %s NULL ", NULL);
-// 	ft_printf(" NULL %s NULL ", NULL);
-// }
+	// TEST(5, print(" %p ", 17));
+
+	int size = printf("%p\n", LONG_MIN);
+	size = ft_printf("%p\n", LONG_MIN);
+	printf("%d\n", size);
+}
